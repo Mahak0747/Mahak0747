@@ -56,7 +56,7 @@ I’m a Computer Science and Engineering student specializing in Artificial Inte
 
 <a href="https://leetcode.com/u/thv7/"><img src="https://leetcard.jacoblin.cool/thv7?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=1&radius=14" width="520" alt="LeetCode statistics for thv7" /></a>
 
-<br/><br/>
+<br/>
 
 <a href="https://leetcode.com/u/thv7/"><img src="https://leetcode-badge-showcase.vercel.app/api?username=thv7&theme=github-dark&limit=10" width="50%" alt="View my earned badges on LeetCode" /></a>
 

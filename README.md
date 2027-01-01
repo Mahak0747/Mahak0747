@@ -26,7 +26,7 @@ I’m a Computer Science and Engineering student specializing in Artificial Inte
 |:--|:--|:--|:--:|
 | **[MedQueue](https://github.com/Mahak0747/MedQueue)** | Clinic appointments and live queues, with role-based access for patients and staff | <sub>React · Express · MongoDB · Socket.IO</sub> | [Open&nbsp;↗](https://medqueue-eta.vercel.app) |
 | **[ContribMatch](https://github.com/Mahak0747/ContribMatch)** | Ranks open GitHub issues against your skills and explains each match | <sub>React · TypeScript · FastAPI · scikit-learn</sub> | [Open&nbsp;↗](https://contrib-match.vercel.app) |
-| **[TradeLy](https://tradely-ivory.vercel.app/)** | Paper trading with NSE market data, virtual funds, orders and holdings | <sub>React · Express · MongoDB · Chart.js</sub> | [Open&nbsp;↗](https://stocktrading-flame.vercel.app) |
+| **[TradeLy](https://github.com/Mahak0747/TradeLy)** | Paper trading with NSE market data, virtual funds, orders and holdings | <sub>React · Express · MongoDB · Chart.js</sub> | [Open&nbsp;↗](https://tradely-ivory.vercel.app/) |
 | **[HabitLy](https://github.com/Mahak0747/HabitLy)** | Monthly habit matrix with streaks, goals, journaling and analytics | <sub>React · Express · MongoDB · Recharts</sub> | [Open&nbsp;↗](https://habitly-peach.vercel.app) |
 | **[WanderHub](https://github.com/Mahak0747/WanderHub)** | Airbnb-inspired rental listings with authentication and authorization | <sub>Express · MongoDB · EJS · Passport</sub> | [Open&nbsp;↗](https://wanderhub-be0n.onrender.com/listings) |
 | **[Eureka](https://github.com/Mahak0747/Eureka)** | Explainable credit card fraud detection | <sub>React · Flask · XGBoost · SHAP</sub> | [Open&nbsp;↗](https://eureka-zu4b.vercel.app/) |
